@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bohdan Senichak - Embedded/Web Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10pt;
+      line-height: 1.45;
+      color: #1a1a2e;
+      background: #fff;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 36px 40px;
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 18px;
+      border-bottom: 2.5px solid #2563eb;
+      margin-bottom: 18px;
+    }
+
+    .header h1 {
+      font-size: 24pt;
+      font-weight: 700;
+      color: #1e293b;
+      letter-spacing: -0.3px;
+      margin-bottom: 2px;
+    }
+
+    .header .title {
+      font-size: 11pt;
+      color: #2563eb;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .header .tagline {
+      font-size: 9pt;
+      color: #64748b;
+      margin-bottom: 10px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .header .contact {
+      font-size: 9pt;
+      color: #64748b;
+    }
+
+    .header .contact a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .header .contact span {
+      margin: 0 6px;
+    }
+
+    .section {
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #2563eb;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 8px;
+    }
+
+    .summary {
+      color: #475569;
+      font-size: 9.5pt;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 28px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 16px;
+    }
+
+    .skill-category {
+      margin-bottom: 2px;
+    }
+
+    .skill-category strong {
+      color: #1e293b;
+      font-size: 9pt;
+    }
+
+    .skill-category span,
+    .skill-category li {
+      color: #475569;
+      font-size: 8.5pt;
+    }
+
+    .skill-category ul {
+      list-style: none;
+      padding-left: 10px;
+    }
+
+    .skill-category li::before {
+      content: "• ";
+      color: #2563eb;
+    }
+
+    .item {
+      margin-bottom: 10px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .item-title {
+      font-weight: 600;
+      color: #1e293b;
+      font-size: 10pt;
+    }
+
+    .item-subtitle {
+      color: #64748b;
+      font-size: 9pt;
+    }
+
+    .item-period {
+      font-size: 8.5pt;
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    .item-description {
+      color: #475569;
+      font-size: 9pt;
+    }
+
+    .item-description ul {
+      list-style: disc;
+      padding-left: 14px;
+      margin-top: 3px;
+    }
+
+    .item-description li {
+      margin-bottom: 1px;
+    }
+
+    .tech {
+      font-size: 8pt;
+      color: #94a3b8;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+
+    .lang-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9pt;
+      margin-bottom: 2px;
+    }
+
+    .lang-item .lang-name {
+      color: #1e293b;
+    }
+
+    .lang-item .lang-level {
+      color: #64748b;
+    }
+
+    .extra-skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px 16px;
+      font-size: 9pt;
+      color: #475569;
+    }
+
+    .extra-skills li {
+      list-style: none;
+      margin-bottom: 1px;
+    }
+
+    .extra-skills li::before {
+      content: "• ";
+      color: #2563eb;
+    }
+
+    @media print {
+      body {
+        padding: 20px;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1>Bohdan Senichak</h1>
+    <div class="title">Embedded Software Developer</div>
+    <div class="tagline">
+      Embedded developer with experience in robotics, IoT, and hardware-software integration. Passionate about building reliable systems that interact with the physical world.
+    </div>
+    <div class="contact">
+      <a href="tel:+380957004260">+38 (095) 700-42-60</a>
+      <span>|</span>
+      <a href="mailto:bsenk77@gmail.com">bsenk77@gmail.com</a>
+      <span>|</span>
+      <a href="https://github.com/BSenichak">GitHub</a>
+      <span>|</span>
+      <a href="https://linkedin.com/in/bohdan-senichak">LinkedIn</a>
+      <span>|</span>
+      Kyiv, Ukraine
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Profile</h2>
+    <p class="summary">
+      Embedded Software Developer with a strong background in C++, microcontrollers (Arduino, ESP32), and robotics. Experience teaching children robotics — wrote programs for robotic cars, developed a custom LED strip library, and built educational projects from scratch. Also managed school electronics inventory, combining technical skills with organizational responsibility.
+    </p>
+  </section>
+
+  <div class="two-col">
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <strong>Embedded</strong>
+          <ul>
+            <li>C / C++</li>
+            <li>Arduino, ESP32</li>
+            <li>RTOS basics</li>
+            <li>I2C, SPI, UART</li>
+            <li>LED strips (WS2812B)</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <strong>Web</strong>
+          <ul>
+            <li>React / Next.js</li>
+            <li>TypeScript / JavaScript</li>
+            <li>Node.js / Express.js</li>
+            <li>WebSocket</li>
+            <li>REST API</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <strong>Hardware</strong>
+          <ul>
+            <li>Electronics troubleshooting</li>
+            <li>Soldering</li>
+            <li>Robotics (line-following, obstacle avoidance)</li>
+            <li>Motors, sensors, encoders</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <strong>DevOps</strong>
+          <ul>
+            <li>Linux (Ubuntu Server)</li>
+            <li>Docker / Docker Compose</li>
+            <li>Nginx / SSL</li>
+            <li>Cloudflare / DNS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">KNU Taras Shevchenko</span>
+          <span class="item-period">2019 — 2024</span>
+        </div>
+        <div class="item-subtitle">Faculty of Physics</div>
+        <div class="item-description">
+          <ul>
+            <li>Bachelor: Metrology and Optical Measurement Technology (2019–2022)</li>
+            <li>Master: Laser and Optical Measurement Technology (2022–2024)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Optical-Mechanical College</span>
+          <span class="item-period">2015 — 2019</span>
+        </div>
+        <div class="item-subtitle">Design of Optical and Optoelectronic Devices</div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section">
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Senior Teacher / Team Lead</span>
+        <span class="item-period">2021 — Present</span>
+      </div>
+      <div class="item-subtitle">Robocode</div>
+      <div class="item-description">
+        <ul>
+          <li>Taught 50+ children robotics and programming fundamentals</li>
+          <li>Developed curriculum for embedded robotics courses</li>
+          <li>Won the Project Robocode competition twice with a team of students</li>
+          <li>Senior location teacher — mentoring junior teachers</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Robotics & Programming Teacher</span>
+        <span class="item-period">2023 — 2024</span>
+      </div>
+      <div class="item-subtitle">ITStep School</div>
+      <div class="item-description">
+        <ul>
+          <li>Taught Python, C#, Unity, and robotics to children</li>
+          <li>Developed hands-on projects with Arduino and ESP32</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Computer Science Teacher</span>
+        <span class="item-period">2024 — Present</span>
+      </div>
+      <div class="item-subtitle">Gymnasium 260, Kyiv</div>
+      <div class="item-description">
+        <ul>
+          <li>Developed the school website from scratch: design to VPS deployment + Cloudflare Tunnel</li>
+          <li>Managed all IT equipment and electronics inventory of the school</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Embedded Projects</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Robotic Cars Programming</span>
+        <span class="item-period">2021 — Present</span>
+      </div>
+      <div class="tech">C++ • Arduino • ESP32 • Motors • Encoders • IR Sensors</div>
+      <div class="item-description">
+        <ul>
+          <li>Developed firmware for line-following robotic cars</li>
+          <li>Implemented PID control algorithms for precise movement</li>
+          <li>Worked with motor drivers, rotary encoders, and IR sensor arrays</li>
+          <li>Created programs for obstacle avoidance and pathfinding</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">LED Strip Library</span>
+        <span class="item-period">2022 — 2023</span>
+      </div>
+      <div class="tech">C++ • Arduino • WS2812B • Embedded</div>
+      <div class="item-description">
+        <ul>
+          <li>Wrote a custom library for controlling WS2812B LED strips</li>
+          <li>Implemented multiple animation modes (rainbow, pulse, wave, color fade)</li>
+          <li>Optimized timing for real-time performance on AVR microcontrollers</li>
+          <li>Used in educational robotics projects for visual feedback</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">School Electronics Inventory System</span>
+        <span class="item-period">2024 — Present</span>
+      </div>
+      <div class="tech">React • Node.js • MySQL • QR Codes</div>
+      <div class="item-description">
+        <ul>
+          <li>Developed a full-stack system for tracking school electronics equipment</li>
+          <li>Created QR code labels for all devices for easy identification</li>
+          <li>Implemented lending/returning workflow with history tracking</li>
+          <li>Handles 100+ electronics items (computers, projectors, sensors)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section class="section">
+      <h2 class="section-title">Languages</h2>
+      <div class="lang-item">
+        <span class="lang-name">Ukrainian</span>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="lang-item">
+        <span class="lang-name">English</span>
+        <span class="lang-level">B1-B2</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Additional Skills</h2>
+      <ul class="extra-skills">
+        <li>Unity 2D/3D + C#</li>
+        <li>Blender (basic 3D models)</li>
+        <li>Python (automation)</li>
+        <li>Docker</li>
+        <li>Git / GitHub</li>
+        <li>Teaching & mentoring</li>
+      </ul>
+    </section>
+  </div>
+
+</body>
+</html>
